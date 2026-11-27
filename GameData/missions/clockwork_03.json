@@ -1,0 +1,9 @@
+{
+  "id": "clockwork_03",
+  "mapId": "clockwork_gallery",
+  "timeLimitSeconds": 180,
+  "lootQuota": 750,
+  "bonusQuota": 1250,
+  "maxCaptureStrikes": 2,
+  "seed": 303
+}

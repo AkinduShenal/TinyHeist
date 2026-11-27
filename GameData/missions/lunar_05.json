@@ -1,0 +1,9 @@
+{
+  "id": "lunar_05",
+  "mapId": "lunar_depot",
+  "timeLimitSeconds": 180,
+  "lootQuota": 1000,
+  "bonusQuota": 2000,
+  "maxCaptureStrikes": 2,
+  "seed": 505
+}

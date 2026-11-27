@@ -1,0 +1,9 @@
+{
+  "id": "archive_02",
+  "mapId": "neon_archive",
+  "timeLimitSeconds": 180,
+  "lootQuota": 1000,
+  "bonusQuota": 1750,
+  "maxCaptureStrikes": 2,
+  "seed": 84
+}

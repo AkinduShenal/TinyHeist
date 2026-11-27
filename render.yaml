@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: tiny-heist-rooms
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Server/Dockerfile
+    dockerContext: .
+    healthCheckPath: /health
+    envVars:
+      - key: ROOM_LIMIT
+        value: 8

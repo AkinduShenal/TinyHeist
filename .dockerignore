@@ -1,0 +1,17 @@
+.git
+.build
+.derivedData*
+artifacts
+App
+GameRender
+Input
+Services
+TinyHeistUITests
+TinyHeist.xcodeproj
+Server/node_modules
+designs
+docs
+.codex
+.agents
+*.zip
+**/.DS_Store

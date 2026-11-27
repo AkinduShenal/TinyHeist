@@ -1,0 +1,9 @@
+# Agent instructions — Tiny Heist
+Read README.md, docs/GAME_DESIGN.md, docs/UI_DESIGN.md, docs/ARCHITECTURE.md, docs/MULTIPLAYER.md, docs/ART_DIRECTION.md and docs/ROADMAP.md before editing. Inspect existing files first; preserve user work. Treat this as a specification pack, not a pre-existing Xcode project.
+- Native iPhone only, Swift 5.9+ / SwiftUI / SpriteKit, iOS 17+, landscape. No paid dependencies or runtime AI, no proprietary assets. Use original fictional environments and abstract game mechanics, not real security systems.
+- Generate a buildable Xcode project with shared scheme; prefer native tools or a free project generator if available. Use programmatic art first. Do not fabricate build results. If Xcode is unavailable, report this and provide exact Mac commands.
+- Work in milestone order. Implement M1 first; test and fix before moving on. Keep a STATUS.md with implemented features, commands, actual results, blockers and next tasks. Do not mark unimplemented modes playable. Avoid placeholder buttons that silently do nothing.
+- Keep simulation independent from SpriteKit rendering and networking. Fixed-step simulation, seeded random generation, typed versioned messages. Never trust client outcomes; host/server decides loot, captures, visibility and wins. Do not transmit unseen opponents to competitive clients.
+- No credentials, paid service signups, deployment or purchases without user approval. Local server first; free hosting optional. Use WSS for public traffic. Do not commit secrets.
+- Test rules, movement, collision, scoring, map validation and AI. Add network tests once networking starts. Build on available Xcode simulator; manual device and LAN test results must be separately labeled.
+- UI: safe areas, readable text, high contrast, reduced motion, adjustable audio/haptics. No real-world criminal instruction, no pay-to-win or manipulative retention.

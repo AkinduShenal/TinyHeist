@@ -1,0 +1,317 @@
+{
+  "id": "lunar_depot",
+  "name": "Lunar Depot",
+  "width": 30,
+  "height": 19,
+  "tiles": [
+    "##############################",
+    "#........#..........#........#",
+    "#........#..........#........#",
+    "#..#..#..#..#...#...#..#..#..#",
+    "#........#..........#........#",
+    "#........#..........#........#",
+    "#............................#",
+    "#####.########.##########.####",
+    "#........#..........#........#",
+    "#............................#",
+    "#........#..........#........#",
+    "#........#..........#........#",
+    "####.#########.##########.####",
+    "#........#..........#........#",
+    "#..#.....#..........#......#.#",
+    "#.....#.....#.........#......#",
+    "#........#.......#..#........#",
+    "#........#..........#........#",
+    "##############################"
+  ],
+  "spawn": {
+    "x": 2,
+    "y": 2
+  },
+  "exit": {
+    "x": 27,
+    "y": 16
+  },
+  "relics": [
+    {
+      "id": "lunar_depot_relic_0",
+      "x": 2,
+      "y": 5,
+      "value": 250
+    },
+    {
+      "id": "lunar_depot_relic_1",
+      "x": 6,
+      "y": 10,
+      "value": 250
+    },
+    {
+      "id": "lunar_depot_relic_2",
+      "x": 15,
+      "y": 10,
+      "value": 500
+    },
+    {
+      "id": "lunar_depot_relic_3",
+      "x": 26,
+      "y": 16,
+      "value": 500
+    },
+    {
+      "id": "lunar_depot_relic_4",
+      "x": 14,
+      "y": 5,
+      "value": 500
+    },
+    {
+      "id": "lunar_depot_relic_5",
+      "x": 25,
+      "y": 5,
+      "value": 500
+    }
+  ],
+  "sentinels": [
+    {
+      "id": "lunar_depot_sentinel_0",
+      "patrol": [
+        {
+          "x": 11,
+          "y": 2
+        },
+        {
+          "x": 18,
+          "y": 2
+        },
+        {
+          "x": 18,
+          "y": 5
+        },
+        {
+          "x": 11,
+          "y": 5
+        }
+      ]
+    },
+    {
+      "id": "lunar_depot_sentinel_1",
+      "patrol": [
+        {
+          "x": 22,
+          "y": 2
+        },
+        {
+          "x": 27,
+          "y": 2
+        },
+        {
+          "x": 27,
+          "y": 5
+        },
+        {
+          "x": 22,
+          "y": 5
+        }
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "x": 1,
+      "y": 1,
+      "width": 8,
+      "height": 6,
+      "name": "DOCK CONTROL",
+      "style": "marble"
+    },
+    {
+      "x": 10,
+      "y": 1,
+      "width": 10,
+      "height": 6,
+      "name": "ION STORAGE",
+      "style": "wood"
+    },
+    {
+      "x": 21,
+      "y": 1,
+      "width": 8,
+      "height": 6,
+      "name": "RELIC CARGO",
+      "style": "marble"
+    },
+    {
+      "x": 1,
+      "y": 8,
+      "width": 28,
+      "height": 4,
+      "name": "TRANSFER SPINE",
+      "style": "marble"
+    },
+    {
+      "x": 1,
+      "y": 13,
+      "width": 8,
+      "height": 5,
+      "name": "HABITAT BAY",
+      "style": "wood"
+    },
+    {
+      "x": 10,
+      "y": 13,
+      "width": 10,
+      "height": 5,
+      "name": "THE ARRAY",
+      "style": "marble"
+    },
+    {
+      "x": 21,
+      "y": 13,
+      "width": 8,
+      "height": 5,
+      "name": "LAUNCH GALLERY",
+      "style": "wood"
+    }
+  ],
+  "fixtures": [
+    {
+      "kind": "shelf",
+      "x": 3,
+      "y": 3
+    },
+    {
+      "kind": "shelf",
+      "x": 6,
+      "y": 3
+    },
+    {
+      "kind": "shelf",
+      "x": 12,
+      "y": 3
+    },
+    {
+      "kind": "shelf",
+      "x": 16,
+      "y": 3
+    },
+    {
+      "kind": "shelf",
+      "x": 23,
+      "y": 3
+    },
+    {
+      "kind": "shelf",
+      "x": 26,
+      "y": 3
+    },
+    {
+      "kind": "shelf",
+      "x": 3,
+      "y": 14
+    },
+    {
+      "kind": "shelf",
+      "x": 12,
+      "y": 15
+    },
+    {
+      "kind": "shelf",
+      "x": 22,
+      "y": 15
+    },
+    {
+      "kind": "display",
+      "x": 6,
+      "y": 15
+    },
+    {
+      "kind": "bench",
+      "x": 17,
+      "y": 16
+    },
+    {
+      "kind": "plant",
+      "x": 27,
+      "y": 14
+    }
+  ],
+  "mechanics": {
+    "tasks": [
+      {
+        "id": "lunar_depot_task_0",
+        "title": "Decode the cargo seals",
+        "kind": "sequence",
+        "cell": {
+          "x": 4,
+          "y": 2
+        },
+        "solution": [
+          3,
+          1,
+          2
+        ]
+      },
+      {
+        "id": "lunar_depot_task_1",
+        "title": "Balance the power grid",
+        "kind": "switches",
+        "cell": {
+          "x": 14,
+          "y": 9
+        },
+        "solution": [
+          1,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "id": "lunar_depot_task_2",
+        "title": "Align the launch dish",
+        "kind": "dial",
+        "cell": {
+          "x": 25,
+          "y": 15
+        },
+        "solution": [
+          1
+        ]
+      }
+    ],
+    "tasksRequired": true,
+    "passages": [
+      {
+        "id": "lunar_depot_passage",
+        "name": "Cargo chute",
+        "a": {
+          "x": 3,
+          "y": 10
+        },
+        "b": {
+          "x": 24,
+          "y": 14
+        }
+      }
+    ],
+    "sabotages": [
+      {
+        "kind": "blackout",
+        "atSecond": 6,
+        "duration": 18,
+        "console": {
+          "x": 6,
+          "y": 2
+        }
+      },
+      {
+        "kind": "exitSeal",
+        "atSecond": 40,
+        "duration": 20,
+        "console": {
+          "x": 6,
+          "y": 2
+        }
+      }
+    ]
+  }
+}

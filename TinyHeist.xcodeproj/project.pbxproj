@@ -1,0 +1,656 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0A1C5A739F46D64EB9AF8CD6 /* GameCore/SentinelController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 427B9C08A9FEB3F6FB43188E /* GameCore/SentinelController.swift */; };
+		12141275DC5541915E72669F /* Services/OnlineSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77FABA0DF8F829E898953A35 /* Services/OnlineSession.swift */; };
+		1C0164A31F8222A968C3E637 /* App/OnlineLobbyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B874E2777FF2A672AD429B92 /* App/OnlineLobbyView.swift */; };
+		1F5D199E259BA7750E58C108 /* GameCore/MissionSystems.swift in Sources */ = {isa = PBXBuildFile; fileRef = D94153E9369B289BD1F74B5B /* GameCore/MissionSystems.swift */; };
+		21EA93E9FCA8E150E35D329F /* GameCore/Operatives.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF9D3946A977512456277F84 /* GameCore/Operatives.swift */; };
+		234288E4AD9C197B90B3D7B1 /* GameCore/GameData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F3B134FC7C01147E0BD3DA3 /* GameCore/GameData.swift */; };
+		246C4E6D24913AD23BA49946 /* TinyHeistTests/MissionSystemsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C79E986E7D6351F7E70F958D /* TinyHeistTests/MissionSystemsTests.swift */; };
+		284F205113F47DA91E967CA8 /* GameRender/MuseumScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A316429A5D076641E78C055 /* GameRender/MuseumScene.swift */; };
+		32AE9250A35FAF9A8A1D8AA2 /* App/TinyHeistApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52B627806DBC85C973EAEE0B /* App/TinyHeistApp.swift */; };
+		453924BD81A2F3A51A943C3A /* App/Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C0566E27E6396AE20DE4036C /* App/Assets.xcassets */; };
+		611FC61671876056A2B1998D /* TinyHeistTests/CooperativeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2405E1B87D9D792C93D12A4 /* TinyHeistTests/CooperativeTests.swift */; };
+		685971DDDE5EC9647416D6CD /* App/OnlineGameplayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85446D66026489408C63F3DF /* App/OnlineGameplayView.swift */; };
+		6DBE55D2572EFB7A25A6C657 /* Services/GameAudio.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA369B160B870BC71DAEBE00 /* Services/GameAudio.swift */; };
+		6E5ADF97B74568D5E0C965A2 /* App/RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98470E50E821F5F2AF00BB26 /* App/RootView.swift */; };
+		74ACBA37BDC93DF7537943B7 /* App/GameplayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7344E5409619A5A7EB6B0D0A /* App/GameplayView.swift */; };
+		7D4CE7039D21AC429A4AE40C /* TinyHeistTests/PreferencesTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8463D3461BC6C7EF8702C6FE /* TinyHeistTests/PreferencesTests.swift */; };
+		7E832BCDBC1B96A6D47127C3 /* App/CharacterSelectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7DF2F7CA9B07FAB66D29630A /* App/CharacterSelectionView.swift */; };
+		8182FD7313892BBF13977973 /* GameCore/CooperativeGame.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB77572DE335D473CF6D317A /* GameCore/CooperativeGame.swift */; };
+		81E86DBBC67B1AB8F0FF5FC0 /* GameCore/Campaign.swift in Sources */ = {isa = PBXBuildFile; fileRef = 713F0AE006DF44F77BFD4BD0 /* GameCore/Campaign.swift */; };
+		88B09039ECE63947E0207807 /* TinyHeistTests/StealthTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD9DC7F85DE491053A027532 /* TinyHeistTests/StealthTests.swift */; };
+		8BB58648F7F04966EDA5DCE5 /* GameCore/Geometry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7805F30293079AECA562B2CC /* GameCore/Geometry.swift */; };
+		8D3F4C3BF092DE3FE18F89E8 /* Services/MuseumSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4536D19BE26FAA437EB5C996 /* Services/MuseumSession.swift */; };
+		97B1638EAD354B8873C8DE1F /* App/MissionMinimap.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63B7D6ECEEB5961A561A06D4 /* App/MissionMinimap.swift */; };
+		9842483F2A434ED9DD4A5CFA /* App/ResultView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FBDEF5BB8E480EC67BD9A346 /* App/ResultView.swift */; };
+		9951B2F59624D6C50A3E7236 /* GameCore/Simulation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00BE12EEAA0223861E3171C2 /* GameCore/Simulation.swift */; };
+		9A00B68E783F1A78DD561982 /* App/HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA1EA89D36C0AA3BE18E6EE8 /* App/HomeView.swift */; };
+		A3C6E324712B06C13300478C /* Input/JoystickView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B68E381EE36A0433A3F78B1 /* Input/JoystickView.swift */; };
+		A436DA8DABC53C9551827EA2 /* App/PuzzleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BF745CA06DF3DE46D1FF4BA /* App/PuzzleView.swift */; };
+		ACD6FC5BC596F4253C9BD13B /* GameRender/ProceduralArt.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8E418741D34787735BFC131 /* GameRender/ProceduralArt.swift */; };
+		B4F0EF6119CE0F8F4C6357AE /* Services/GameSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA3E963E78643094871E58B8 /* Services/GameSession.swift */; };
+		BF2041CE164D2281A2EA329C /* TinyHeistUITests/TinyHeistUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FFC9CAD44EE7723FA56205E6 /* TinyHeistUITests/TinyHeistUITests.swift */; };
+		C4767C081F8A435490D9F506 /* GameRender/MuseumEnvironment.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E7DD1BA2247CD612DD14878 /* GameRender/MuseumEnvironment.swift */; };
+		C733C6442A281599567C6C83 /* App/SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F499F78180BFBC467A0E27B8 /* App/SettingsView.swift */; };
+		CC1A38C8F46D427E1121F7B2 /* GameRender/EnvironmentArt.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57E8DF26B8FDBBF51E54121A /* GameRender/EnvironmentArt.swift */; };
+		CC6C1036DC208543F91B1F7C /* TinyHeistTests/GameCoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B7BFFD844A353ABCD3E57C4 /* TinyHeistTests/GameCoreTests.swift */; };
+		CE616C6B4D5D2068A1642076 /* App/Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74F9AAD7871BCD7BC41CDCF5 /* App/Theme.swift */; };
+		CF36BF6B7205E66DFFF36463 /* GameCore/Collision.swift in Sources */ = {isa = PBXBuildFile; fileRef = 641F3774D13B10DE4B49B030 /* GameCore/Collision.swift */; };
+		D24C326D14A1859395D08623 /* GameCore/OnlineProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2970EDF9449AC717A58A955C /* GameCore/OnlineProtocol.swift */; };
+		D61B5BD0637542BEB69F3C75 /* TinyHeistTests/AudioSessionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5524A76C33A03CE1A01AD31 /* TinyHeistTests/AudioSessionTests.swift */; };
+		E2BB762604E140C53A0DA2D4 /* GameCore/MapValidator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01C964FA1955BBE7C6738AE4 /* GameCore/MapValidator.swift */; };
+		E9A2ECE6076B7E7589E4A0E3 /* TinyHeistTests/CampaignTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6687E762BE477A2055701A07 /* TinyHeistTests/CampaignTests.swift */; };
+		EDA1F76406295BE76D73C130 /* GameData in Resources */ = {isa = PBXBuildFile; fileRef = 92DD673ADD0C73E6BE1EAE1D /* GameData */; };
+		EF21E32B6B061E48FCECA1EB /* Services/Preferences.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79E2A9853440B114171B78A3 /* Services/Preferences.swift */; };
+		F20D9739D6DDF71DD1683A0E /* TinyHeistTests/OperativeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0EFAC869CB1740BEF82AEF57 /* TinyHeistTests/OperativeTests.swift */; };
+		FF5846819808F0D528EAFC7C /* TinyHeistTests/OnlineSessionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D02B33D40FA60BCD65CFFC51 /* TinyHeistTests/OnlineSessionTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		6F497B2A216D811365207603 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 98F54143AB4E86B28C3AFEE0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E9E8A73EBE63C40DC581C620;
+			remoteInfo = TinyHeist;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0032137ACC39C0D88B0D52F2 /* TinyHeist.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TinyHeist.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		00BE12EEAA0223861E3171C2 /* GameCore/Simulation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameCore/Simulation.swift; sourceTree = "<group>"; };
+		01C964FA1955BBE7C6738AE4 /* GameCore/MapValidator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameCore/MapValidator.swift; sourceTree = "<group>"; };
+		0E7DD1BA2247CD612DD14878 /* GameRender/MuseumEnvironment.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameRender/MuseumEnvironment.swift; sourceTree = "<group>"; };
+		0EFAC869CB1740BEF82AEF57 /* TinyHeistTests/OperativeTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TinyHeistTests/OperativeTests.swift; sourceTree = "<group>"; };
+		2970EDF9449AC717A58A955C /* GameCore/OnlineProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameCore/OnlineProtocol.swift; sourceTree = "<group>"; };
+		3B68E381EE36A0433A3F78B1 /* Input/JoystickView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Input/JoystickView.swift; sourceTree = "<group>"; };
+		427B9C08A9FEB3F6FB43188E /* GameCore/SentinelController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameCore/SentinelController.swift; sourceTree = "<group>"; };
+		4536D19BE26FAA437EB5C996 /* Services/MuseumSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Services/MuseumSession.swift; sourceTree = "<group>"; };
+		4A316429A5D076641E78C055 /* GameRender/MuseumScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameRender/MuseumScene.swift; sourceTree = "<group>"; };
+		52B627806DBC85C973EAEE0B /* App/TinyHeistApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/TinyHeistApp.swift; sourceTree = "<group>"; };
+		57E8DF26B8FDBBF51E54121A /* GameRender/EnvironmentArt.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameRender/EnvironmentArt.swift; sourceTree = "<group>"; };
+		5B7BFFD844A353ABCD3E57C4 /* TinyHeistTests/GameCoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TinyHeistTests/GameCoreTests.swift; sourceTree = "<group>"; };
+		5BF745CA06DF3DE46D1FF4BA /* App/PuzzleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/PuzzleView.swift; sourceTree = "<group>"; };
+		63B7D6ECEEB5961A561A06D4 /* App/MissionMinimap.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/MissionMinimap.swift; sourceTree = "<group>"; };
+		641F3774D13B10DE4B49B030 /* GameCore/Collision.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameCore/Collision.swift; sourceTree = "<group>"; };
+		6687E762BE477A2055701A07 /* TinyHeistTests/CampaignTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TinyHeistTests/CampaignTests.swift; sourceTree = "<group>"; };
+		6F3B134FC7C01147E0BD3DA3 /* GameCore/GameData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameCore/GameData.swift; sourceTree = "<group>"; };
+		713F0AE006DF44F77BFD4BD0 /* GameCore/Campaign.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameCore/Campaign.swift; sourceTree = "<group>"; };
+		7344E5409619A5A7EB6B0D0A /* App/GameplayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/GameplayView.swift; sourceTree = "<group>"; };
+		74F9AAD7871BCD7BC41CDCF5 /* App/Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/Theme.swift; sourceTree = "<group>"; };
+		77FABA0DF8F829E898953A35 /* Services/OnlineSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Services/OnlineSession.swift; sourceTree = "<group>"; };
+		7805F30293079AECA562B2CC /* GameCore/Geometry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameCore/Geometry.swift; sourceTree = "<group>"; };
+		79E2A9853440B114171B78A3 /* Services/Preferences.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Services/Preferences.swift; sourceTree = "<group>"; };
+		7DF2F7CA9B07FAB66D29630A /* App/CharacterSelectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/CharacterSelectionView.swift; sourceTree = "<group>"; };
+		8463D3461BC6C7EF8702C6FE /* TinyHeistTests/PreferencesTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TinyHeistTests/PreferencesTests.swift; sourceTree = "<group>"; };
+		85446D66026489408C63F3DF /* App/OnlineGameplayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/OnlineGameplayView.swift; sourceTree = "<group>"; };
+		8C40A79A17A7A375492D6657 /* TinyHeistUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TinyHeistUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		92DD673ADD0C73E6BE1EAE1D /* GameData */ = {isa = PBXFileReference; lastKnownFileType = folder; path = GameData; sourceTree = "<group>"; };
+		98470E50E821F5F2AF00BB26 /* App/RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/RootView.swift; sourceTree = "<group>"; };
+		A8E418741D34787735BFC131 /* GameRender/ProceduralArt.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameRender/ProceduralArt.swift; sourceTree = "<group>"; };
+		AF9D3946A977512456277F84 /* GameCore/Operatives.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameCore/Operatives.swift; sourceTree = "<group>"; };
+		B2405E1B87D9D792C93D12A4 /* TinyHeistTests/CooperativeTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TinyHeistTests/CooperativeTests.swift; sourceTree = "<group>"; };
+		B5524A76C33A03CE1A01AD31 /* TinyHeistTests/AudioSessionTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TinyHeistTests/AudioSessionTests.swift; sourceTree = "<group>"; };
+		B874E2777FF2A672AD429B92 /* App/OnlineLobbyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/OnlineLobbyView.swift; sourceTree = "<group>"; };
+		BA3E963E78643094871E58B8 /* Services/GameSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Services/GameSession.swift; sourceTree = "<group>"; };
+		C0566E27E6396AE20DE4036C /* App/Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = App/Assets.xcassets; sourceTree = "<group>"; };
+		C79E986E7D6351F7E70F958D /* TinyHeistTests/MissionSystemsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TinyHeistTests/MissionSystemsTests.swift; sourceTree = "<group>"; };
+		CA369B160B870BC71DAEBE00 /* Services/GameAudio.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Services/GameAudio.swift; sourceTree = "<group>"; };
+		CB77572DE335D473CF6D317A /* GameCore/CooperativeGame.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameCore/CooperativeGame.swift; sourceTree = "<group>"; };
+		D02B33D40FA60BCD65CFFC51 /* TinyHeistTests/OnlineSessionTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TinyHeistTests/OnlineSessionTests.swift; sourceTree = "<group>"; };
+		D94153E9369B289BD1F74B5B /* GameCore/MissionSystems.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameCore/MissionSystems.swift; sourceTree = "<group>"; };
+		DD9DC7F85DE491053A027532 /* TinyHeistTests/StealthTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TinyHeistTests/StealthTests.swift; sourceTree = "<group>"; };
+		E090EADBFB50D7D38C4AD264 /* App/Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = App/Info.plist; sourceTree = "<group>"; };
+		EA1EA89D36C0AA3BE18E6EE8 /* App/HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/HomeView.swift; sourceTree = "<group>"; };
+		F499F78180BFBC467A0E27B8 /* App/SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/SettingsView.swift; sourceTree = "<group>"; };
+		F55AB1C64F27F2871774B63D /* TinyHeistTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TinyHeistTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		FBDEF5BB8E480EC67BD9A346 /* App/ResultView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/ResultView.swift; sourceTree = "<group>"; };
+		FFC9CAD44EE7723FA56205E6 /* TinyHeistUITests/TinyHeistUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TinyHeistUITests/TinyHeistUITests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		178AFF54238B3FBE9489971F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		56874B908E2561C1082B1333 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8DE81E4A20FB8E66785E7316 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		05987D4BD922C55DFEED795D /* TinyHeistUITests */ = {
+			isa = PBXGroup;
+			children = (
+				FFC9CAD44EE7723FA56205E6 /* TinyHeistUITests/TinyHeistUITests.swift */,
+			);
+			name = TinyHeistUITests;
+			sourceTree = "<group>";
+		};
+		1C48CE29E4E135EE62951B22 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				7DF2F7CA9B07FAB66D29630A /* App/CharacterSelectionView.swift */,
+				7344E5409619A5A7EB6B0D0A /* App/GameplayView.swift */,
+				EA1EA89D36C0AA3BE18E6EE8 /* App/HomeView.swift */,
+				63B7D6ECEEB5961A561A06D4 /* App/MissionMinimap.swift */,
+				85446D66026489408C63F3DF /* App/OnlineGameplayView.swift */,
+				B874E2777FF2A672AD429B92 /* App/OnlineLobbyView.swift */,
+				5BF745CA06DF3DE46D1FF4BA /* App/PuzzleView.swift */,
+				FBDEF5BB8E480EC67BD9A346 /* App/ResultView.swift */,
+				98470E50E821F5F2AF00BB26 /* App/RootView.swift */,
+				F499F78180BFBC467A0E27B8 /* App/SettingsView.swift */,
+				74F9AAD7871BCD7BC41CDCF5 /* App/Theme.swift */,
+				52B627806DBC85C973EAEE0B /* App/TinyHeistApp.swift */,
+			);
+			name = App;
+			sourceTree = "<group>";
+		};
+		5151B46607EBC8890D8DFCC2 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				0032137ACC39C0D88B0D52F2 /* TinyHeist.app */,
+				F55AB1C64F27F2871774B63D /* TinyHeistTests.xctest */,
+				8C40A79A17A7A375492D6657 /* TinyHeistUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		55805070E412265DA3B57925 /* GameRender */ = {
+			isa = PBXGroup;
+			children = (
+				57E8DF26B8FDBBF51E54121A /* GameRender/EnvironmentArt.swift */,
+				0E7DD1BA2247CD612DD14878 /* GameRender/MuseumEnvironment.swift */,
+				4A316429A5D076641E78C055 /* GameRender/MuseumScene.swift */,
+				A8E418741D34787735BFC131 /* GameRender/ProceduralArt.swift */,
+			);
+			name = GameRender;
+			sourceTree = "<group>";
+		};
+		6C10BF9DCBC6E9FD6040F204 /* Input */ = {
+			isa = PBXGroup;
+			children = (
+				3B68E381EE36A0433A3F78B1 /* Input/JoystickView.swift */,
+			);
+			name = Input;
+			sourceTree = "<group>";
+		};
+		6EE67047A4B2648DDBB08231 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				CA369B160B870BC71DAEBE00 /* Services/GameAudio.swift */,
+				BA3E963E78643094871E58B8 /* Services/GameSession.swift */,
+				4536D19BE26FAA437EB5C996 /* Services/MuseumSession.swift */,
+				77FABA0DF8F829E898953A35 /* Services/OnlineSession.swift */,
+				79E2A9853440B114171B78A3 /* Services/Preferences.swift */,
+			);
+			name = Services;
+			sourceTree = "<group>";
+		};
+		92B1E5A8569A784D92BD6A9E /* GameCore */ = {
+			isa = PBXGroup;
+			children = (
+				713F0AE006DF44F77BFD4BD0 /* GameCore/Campaign.swift */,
+				641F3774D13B10DE4B49B030 /* GameCore/Collision.swift */,
+				CB77572DE335D473CF6D317A /* GameCore/CooperativeGame.swift */,
+				6F3B134FC7C01147E0BD3DA3 /* GameCore/GameData.swift */,
+				7805F30293079AECA562B2CC /* GameCore/Geometry.swift */,
+				01C964FA1955BBE7C6738AE4 /* GameCore/MapValidator.swift */,
+				D94153E9369B289BD1F74B5B /* GameCore/MissionSystems.swift */,
+				2970EDF9449AC717A58A955C /* GameCore/OnlineProtocol.swift */,
+				AF9D3946A977512456277F84 /* GameCore/Operatives.swift */,
+				427B9C08A9FEB3F6FB43188E /* GameCore/SentinelController.swift */,
+				00BE12EEAA0223861E3171C2 /* GameCore/Simulation.swift */,
+			);
+			name = GameCore;
+			sourceTree = "<group>";
+		};
+		A1CEB73C85D441AE74515527 /* TinyHeistTests */ = {
+			isa = PBXGroup;
+			children = (
+				B5524A76C33A03CE1A01AD31 /* TinyHeistTests/AudioSessionTests.swift */,
+				6687E762BE477A2055701A07 /* TinyHeistTests/CampaignTests.swift */,
+				B2405E1B87D9D792C93D12A4 /* TinyHeistTests/CooperativeTests.swift */,
+				5B7BFFD844A353ABCD3E57C4 /* TinyHeistTests/GameCoreTests.swift */,
+				C79E986E7D6351F7E70F958D /* TinyHeistTests/MissionSystemsTests.swift */,
+				D02B33D40FA60BCD65CFFC51 /* TinyHeistTests/OnlineSessionTests.swift */,
+				0EFAC869CB1740BEF82AEF57 /* TinyHeistTests/OperativeTests.swift */,
+				8463D3461BC6C7EF8702C6FE /* TinyHeistTests/PreferencesTests.swift */,
+				DD9DC7F85DE491053A027532 /* TinyHeistTests/StealthTests.swift */,
+			);
+			name = TinyHeistTests;
+			sourceTree = "<group>";
+		};
+		E5ECFF9B6EE6172F40400B86 /* TinyHeist */ = {
+			isa = PBXGroup;
+			children = (
+				1C48CE29E4E135EE62951B22 /* App */,
+				92B1E5A8569A784D92BD6A9E /* GameCore */,
+				55805070E412265DA3B57925 /* GameRender */,
+				6C10BF9DCBC6E9FD6040F204 /* Input */,
+				6EE67047A4B2648DDBB08231 /* Services */,
+				A1CEB73C85D441AE74515527 /* TinyHeistTests */,
+				05987D4BD922C55DFEED795D /* TinyHeistUITests */,
+				92DD673ADD0C73E6BE1EAE1D /* GameData */,
+				E090EADBFB50D7D38C4AD264 /* App/Info.plist */,
+				5151B46607EBC8890D8DFCC2 /* Products */,
+				C0566E27E6396AE20DE4036C /* App/Assets.xcassets */,
+			);
+			name = TinyHeist;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		55B27BF6935E57881C27B464 /* TinyHeistUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9654E57B7D25061D60A8D89C /* Build configuration list for PBXNativeTarget "TinyHeistUITests" */;
+			buildPhases = (
+				A9107B14A2AD6961937262FF /* Sources */,
+				8DE81E4A20FB8E66785E7316 /* Frameworks */,
+				5C4BEAF9859D754EA012510F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				1A2BEFDB30F52B7253747FC5 /* PBXTargetDependency */,
+			);
+			name = TinyHeistUITests;
+			productName = TinyHeistUITests;
+			productReference = 8C40A79A17A7A375492D6657 /* TinyHeistUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		94B2A61FF65C778775119BF5 /* TinyHeistTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8062DD9A96681D3CDC7AC8B4 /* Build configuration list for PBXNativeTarget "TinyHeistTests" */;
+			buildPhases = (
+				48F3F3BBDF0D5828AD6B9BE4 /* Sources */,
+				56874B908E2561C1082B1333 /* Frameworks */,
+				6AE2649392ABFAD843E00344 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				1A2BEFDB30F52B7253747FC5 /* PBXTargetDependency */,
+			);
+			name = TinyHeistTests;
+			productName = TinyHeistTests;
+			productReference = F55AB1C64F27F2871774B63D /* TinyHeistTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		E9E8A73EBE63C40DC581C620 /* TinyHeist */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 28BA91ECCAACC46C4CA61EFE /* Build configuration list for PBXNativeTarget "TinyHeist" */;
+			buildPhases = (
+				A55C33DCCEE14E038C8C54BF /* Sources */,
+				178AFF54238B3FBE9489971F /* Frameworks */,
+				332E0DF281E02DED63FD831D /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TinyHeist;
+			productName = TinyHeist;
+			productReference = 0032137ACC39C0D88B0D52F2 /* TinyHeist.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		98F54143AB4E86B28C3AFEE0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					55B27BF6935E57881C27B464 = {
+						TestTargetID = E9E8A73EBE63C40DC581C620;
+					};
+					94B2A61FF65C778775119BF5 = {
+						TestTargetID = E9E8A73EBE63C40DC581C620;
+					};
+				};
+			};
+			buildConfigurationList = 84BBAC37BE387BB883EA01D5 /* Build configuration list for PBXProject "TinyHeist" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = E5ECFF9B6EE6172F40400B86 /* TinyHeist */;
+			productRefGroup = 5151B46607EBC8890D8DFCC2 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E9E8A73EBE63C40DC581C620 /* TinyHeist */,
+				94B2A61FF65C778775119BF5 /* TinyHeistTests */,
+				55B27BF6935E57881C27B464 /* TinyHeistUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		332E0DF281E02DED63FD831D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EDA1F76406295BE76D73C130 /* GameData in Resources */,
+				453924BD81A2F3A51A943C3A /* App/Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5C4BEAF9859D754EA012510F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6AE2649392ABFAD843E00344 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		48F3F3BBDF0D5828AD6B9BE4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D61B5BD0637542BEB69F3C75 /* TinyHeistTests/AudioSessionTests.swift in Sources */,
+				E9A2ECE6076B7E7589E4A0E3 /* TinyHeistTests/CampaignTests.swift in Sources */,
+				611FC61671876056A2B1998D /* TinyHeistTests/CooperativeTests.swift in Sources */,
+				CC6C1036DC208543F91B1F7C /* TinyHeistTests/GameCoreTests.swift in Sources */,
+				246C4E6D24913AD23BA49946 /* TinyHeistTests/MissionSystemsTests.swift in Sources */,
+				FF5846819808F0D528EAFC7C /* TinyHeistTests/OnlineSessionTests.swift in Sources */,
+				F20D9739D6DDF71DD1683A0E /* TinyHeistTests/OperativeTests.swift in Sources */,
+				7D4CE7039D21AC429A4AE40C /* TinyHeistTests/PreferencesTests.swift in Sources */,
+				88B09039ECE63947E0207807 /* TinyHeistTests/StealthTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A55C33DCCEE14E038C8C54BF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7E832BCDBC1B96A6D47127C3 /* App/CharacterSelectionView.swift in Sources */,
+				74ACBA37BDC93DF7537943B7 /* App/GameplayView.swift in Sources */,
+				9A00B68E783F1A78DD561982 /* App/HomeView.swift in Sources */,
+				97B1638EAD354B8873C8DE1F /* App/MissionMinimap.swift in Sources */,
+				685971DDDE5EC9647416D6CD /* App/OnlineGameplayView.swift in Sources */,
+				1C0164A31F8222A968C3E637 /* App/OnlineLobbyView.swift in Sources */,
+				A436DA8DABC53C9551827EA2 /* App/PuzzleView.swift in Sources */,
+				9842483F2A434ED9DD4A5CFA /* App/ResultView.swift in Sources */,
+				6E5ADF97B74568D5E0C965A2 /* App/RootView.swift in Sources */,
+				C733C6442A281599567C6C83 /* App/SettingsView.swift in Sources */,
+				CE616C6B4D5D2068A1642076 /* App/Theme.swift in Sources */,
+				32AE9250A35FAF9A8A1D8AA2 /* App/TinyHeistApp.swift in Sources */,
+				81E86DBBC67B1AB8F0FF5FC0 /* GameCore/Campaign.swift in Sources */,
+				CF36BF6B7205E66DFFF36463 /* GameCore/Collision.swift in Sources */,
+				8182FD7313892BBF13977973 /* GameCore/CooperativeGame.swift in Sources */,
+				234288E4AD9C197B90B3D7B1 /* GameCore/GameData.swift in Sources */,
+				8BB58648F7F04966EDA5DCE5 /* GameCore/Geometry.swift in Sources */,
+				E2BB762604E140C53A0DA2D4 /* GameCore/MapValidator.swift in Sources */,
+				1F5D199E259BA7750E58C108 /* GameCore/MissionSystems.swift in Sources */,
+				D24C326D14A1859395D08623 /* GameCore/OnlineProtocol.swift in Sources */,
+				21EA93E9FCA8E150E35D329F /* GameCore/Operatives.swift in Sources */,
+				0A1C5A739F46D64EB9AF8CD6 /* GameCore/SentinelController.swift in Sources */,
+				9951B2F59624D6C50A3E7236 /* GameCore/Simulation.swift in Sources */,
+				CC1A38C8F46D427E1121F7B2 /* GameRender/EnvironmentArt.swift in Sources */,
+				C4767C081F8A435490D9F506 /* GameRender/MuseumEnvironment.swift in Sources */,
+				284F205113F47DA91E967CA8 /* GameRender/MuseumScene.swift in Sources */,
+				ACD6FC5BC596F4253C9BD13B /* GameRender/ProceduralArt.swift in Sources */,
+				A3C6E324712B06C13300478C /* Input/JoystickView.swift in Sources */,
+				6DBE55D2572EFB7A25A6C657 /* Services/GameAudio.swift in Sources */,
+				B4F0EF6119CE0F8F4C6357AE /* Services/GameSession.swift in Sources */,
+				8D3F4C3BF092DE3FE18F89E8 /* Services/MuseumSession.swift in Sources */,
+				12141275DC5541915E72669F /* Services/OnlineSession.swift in Sources */,
+				EF21E32B6B061E48FCECA1EB /* Services/Preferences.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A9107B14A2AD6961937262FF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BF2041CE164D2281A2EA329C /* TinyHeistUITests/TinyHeistUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		1A2BEFDB30F52B7253747FC5 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E9E8A73EBE63C40DC581C620 /* TinyHeist */;
+			targetProxy = 6F497B2A216D811365207603 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		16F9DA685A3BA2253CA7F6DC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = B3Z57GJJY8;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tinyheist.game;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		26193114880B1FDA25301644 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.tinyheist.tinyheisttests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TinyHeist.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/TinyHeist";
+			};
+			name = Release;
+		};
+		79A8A3044A6E58FDF4976778 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = B3Z57GJJY8;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tinyheist.game;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		A9497CE23FDDC0787512981E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CODE_SIGN_STYLE = Automatic;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		A9DD297AC466B8C891118663 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CODE_SIGN_STYLE = Automatic;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		CBE4CFDC30F9E750671A2949 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.tinyheist.tinyheistuitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				TEST_TARGET_NAME = TinyHeist;
+			};
+			name = Debug;
+		};
+		D38DF5F142444383C4719DBD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.tinyheist.tinyheistuitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				TEST_TARGET_NAME = TinyHeist;
+			};
+			name = Release;
+		};
+		D7B831BB3228C6087D422EE2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.tinyheist.tinyheisttests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TinyHeist.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/TinyHeist";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		28BA91ECCAACC46C4CA61EFE /* Build configuration list for PBXNativeTarget "TinyHeist" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				16F9DA685A3BA2253CA7F6DC /* Debug */,
+				79A8A3044A6E58FDF4976778 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8062DD9A96681D3CDC7AC8B4 /* Build configuration list for PBXNativeTarget "TinyHeistTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D7B831BB3228C6087D422EE2 /* Debug */,
+				26193114880B1FDA25301644 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		84BBAC37BE387BB883EA01D5 /* Build configuration list for PBXProject "TinyHeist" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A9497CE23FDDC0787512981E /* Debug */,
+				A9DD297AC466B8C891118663 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9654E57B7D25061D60A8D89C /* Build configuration list for PBXNativeTarget "TinyHeistUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CBE4CFDC30F9E750671A2949 /* Debug */,
+				D38DF5F142444383C4719DBD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 98F54143AB4E86B28C3AFEE0 /* Project object */;
+}

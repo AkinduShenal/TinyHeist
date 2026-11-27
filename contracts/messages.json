@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "examples": [
+    {
+      "v": 1,
+      "type": "join",
+      "roomCode": "ABC234",
+      "requestId": "req1"
+    },
+    {
+      "v": 1,
+      "type": "input",
+      "seq": 15,
+      "tick": 120,
+      "direction": {
+        "x": 0.5,
+        "y": 0
+      },
+      "action": "interact"
+    },
+    {
+      "v": 1,
+      "type": "snapshot",
+      "tick": 121,
+      "entities": [
+        {
+          "id": "self",
+          "x": 2.5,
+          "y": 3.5,
+          "role": "thief"
+        }
+      ],
+      "bankedLoot": 0,
+      "remainingTicks": 4379
+    },
+    {
+      "v": 1,
+      "type": "event",
+      "eventId": "e1",
+      "kind": "lootCollected",
+      "relicId": "r1"
+    },
+    {
+      "v": 1,
+      "type": "result",
+      "winner": "thieves",
+      "bankedLoot": 500
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "missionId": "gallery_01",
+    "subtitle": "Explore the expanded exhibition wings."
+  },
+  {
+    "missionId": "archive_02",
+    "subtitle": "A larger archive. Three sentinels. One way out."
+  },
+  {
+    "missionId": "clockwork_03",
+    "subtitle": "Three mechanisms. A sealed exit. Find the gear tunnel."
+  },
+  {
+    "missionId": "verdant_04",
+    "subtitle": "Glasshouse puzzles and hidden paths beneath the gardens."
+  },
+  {
+    "missionId": "lunar_05",
+    "subtitle": "A cargo maze with power faults and a secret transfer chute."
+  }
+]

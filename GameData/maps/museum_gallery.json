@@ -1,0 +1,258 @@
+{
+  "id": "museum_gallery",
+  "name": "Midnight Museum",
+  "width": 24,
+  "height": 17,
+  "tiles": [
+    "########################",
+    "#.....#........#.......#",
+    "#.....#........#..#.#..#",
+    "#......................#",
+    "#.....#................#",
+    "###.#####.####.#.......#",
+    "#..............#.......#",
+    "#.##......#....#..#.#..#",
+    "#..#......#....#.......#",
+    "#..............#.......#",
+    "###..######..######..###",
+    "#......................#",
+    "#...#....#..#.....#..#.#",
+    "#..............#.......#",
+    "#..............#.......#",
+    "#..............#.......#",
+    "########################"
+  ],
+  "spawn": {
+    "x": 2,
+    "y": 2
+  },
+  "exit": {
+    "x": 22,
+    "y": 15
+  },
+  "relics": [
+    {
+      "id": "r1",
+      "x": 4,
+      "y": 2,
+      "value": 100
+    },
+    {
+      "id": "r2",
+      "x": 10,
+      "y": 2,
+      "value": 250
+    },
+    {
+      "id": "r3",
+      "x": 12,
+      "y": 7,
+      "value": 500
+    },
+    {
+      "id": "r4",
+      "x": 20,
+      "y": 4,
+      "value": 250
+    },
+    {
+      "id": "r5",
+      "x": 20,
+      "y": 14,
+      "value": 500
+    },
+    {
+      "id": "r6",
+      "x": 6,
+      "y": 13,
+      "value": 250
+    }
+  ],
+  "sentinels": [
+    {
+      "id": "g1",
+      "patrol": [
+        {
+          "x": 8,
+          "y": 3
+        },
+        {
+          "x": 12,
+          "y": 3
+        },
+        {
+          "x": 12,
+          "y": 4
+        },
+        {
+          "x": 8,
+          "y": 4
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "patrol": [
+        {
+          "x": 17,
+          "y": 4
+        },
+        {
+          "x": 21,
+          "y": 4
+        },
+        {
+          "x": 21,
+          "y": 6
+        },
+        {
+          "x": 17,
+          "y": 6
+        }
+      ]
+    }
+  ],
+  "fixtures": [
+    {
+      "kind": "display",
+      "x": 18,
+      "y": 2
+    },
+    {
+      "kind": "display",
+      "x": 20,
+      "y": 2
+    },
+    {
+      "kind": "bench",
+      "x": 18,
+      "y": 7
+    },
+    {
+      "kind": "bench",
+      "x": 20,
+      "y": 7
+    },
+    {
+      "kind": "bench",
+      "x": 4,
+      "y": 12
+    },
+    {
+      "kind": "display",
+      "x": 9,
+      "y": 12
+    },
+    {
+      "kind": "display",
+      "x": 18,
+      "y": 12
+    },
+    {
+      "kind": "plant",
+      "x": 21,
+      "y": 12
+    },
+    {
+      "kind": "plant",
+      "x": 2,
+      "y": 7
+    },
+    {
+      "kind": "plant",
+      "x": 12,
+      "y": 12
+    }
+  ],
+  "rooms": [
+    {
+      "x": 1,
+      "y": 1,
+      "width": 5,
+      "height": 4,
+      "name": "THE FOYER",
+      "style": "marble"
+    },
+    {
+      "x": 7,
+      "y": 1,
+      "width": 8,
+      "height": 4,
+      "name": "EAST GALLERY",
+      "style": "marble"
+    },
+    {
+      "x": 16,
+      "y": 1,
+      "width": 7,
+      "height": 9,
+      "name": "SCULPTURE WING",
+      "style": "wood"
+    },
+    {
+      "x": 1,
+      "y": 11,
+      "width": 14,
+      "height": 5,
+      "name": "THE COLONNADE",
+      "style": "marble"
+    },
+    {
+      "x": 16,
+      "y": 11,
+      "width": 7,
+      "height": 5,
+      "name": "PRIVATE COLLECTION",
+      "style": "wood"
+    }
+  ],
+  "mechanics": {
+    "tasks": [
+      {
+        "id": "museum_gallery_side_0",
+        "title": "Decode the relic seals",
+        "kind": "sequence",
+        "cell": {
+          "x": 3,
+          "y": 2
+        },
+        "solution": [
+          0,
+          2,
+          1
+        ]
+      },
+      {
+        "id": "museum_gallery_side_1",
+        "title": "Restore the display circuit",
+        "kind": "switches",
+        "cell": {
+          "x": 5,
+          "y": 8
+        },
+        "solution": [
+          1,
+          0,
+          0,
+          1
+        ]
+      }
+    ],
+    "tasksRequired": false,
+    "passages": [
+      {
+        "id": "museum_gallery_passage",
+        "name": "Curator passage",
+        "a": {
+          "x": 3,
+          "y": 4
+        },
+        "b": {
+          "x": 19,
+          "y": 14
+        }
+      }
+    ],
+    "sabotages": []
+  }
+}

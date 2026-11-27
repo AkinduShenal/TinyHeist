@@ -1,0 +1,16 @@
+[
+  {
+    "id": "runner",
+    "role": "thief",
+    "walkTilesPerSecond": 3,
+    "sneakTilesPerSecond": 1.5,
+    "ability": "dash"
+  },
+  {
+    "id": "sentinel",
+    "role": "guard",
+    "walkTilesPerSecond": 2,
+    "visionDegrees": 75,
+    "visionRangeTiles": 4
+  }
+]

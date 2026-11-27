@@ -1,0 +1,9 @@
+{
+  "id": "verdant_04",
+  "mapId": "verdant_conservatory",
+  "timeLimitSeconds": 180,
+  "lootQuota": 1000,
+  "bonusQuota": 1750,
+  "maxCaptureStrikes": 2,
+  "seed": 404
+}

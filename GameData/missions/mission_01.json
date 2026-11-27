@@ -1,0 +1,9 @@
+{
+  "id": "mission_01",
+  "mapId": "museum_01",
+  "timeLimitSeconds": 150,
+  "lootQuota": 500,
+  "bonusQuota": 750,
+  "maxCaptureStrikes": 2,
+  "seed": 42
+}

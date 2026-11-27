@@ -1,0 +1,328 @@
+{
+  "id": "clockwork_gallery",
+  "name": "Clockwork Gallery",
+  "width": 26,
+  "height": 20,
+  "tiles": [
+    "##########################",
+    "#.......#........#.......#",
+    "#.......#........#.......#",
+    "#..#..#.#.#....#.#..#..#.#",
+    "#.......#........#.......#",
+    "#........................#",
+    "#.......#........#.......#",
+    "####.#######.########.####",
+    "#.......#........#.......#",
+    "#..#....#.#......#..#....#",
+    "#........................#",
+    "#.....#.#......#.#.....#.#",
+    "#.......#........#.......#",
+    "####.#######.########.####",
+    "#.......#........#.......#",
+    "#........................#",
+    "#.....#.#.....#..#.......#",
+    "#.......#........#.......#",
+    "#.......#........#.......#",
+    "##########################"
+  ],
+  "spawn": {
+    "x": 2,
+    "y": 2
+  },
+  "exit": {
+    "x": 23,
+    "y": 17
+  },
+  "relics": [
+    {
+      "id": "clockwork_gallery_relic_0",
+      "x": 2,
+      "y": 5,
+      "value": 100
+    },
+    {
+      "id": "clockwork_gallery_relic_1",
+      "x": 6,
+      "y": 9,
+      "value": 250
+    },
+    {
+      "id": "clockwork_gallery_relic_2",
+      "x": 12,
+      "y": 3,
+      "value": 250
+    },
+    {
+      "id": "clockwork_gallery_relic_3",
+      "x": 12,
+      "y": 11,
+      "value": 500
+    },
+    {
+      "id": "clockwork_gallery_relic_4",
+      "x": 21,
+      "y": 5,
+      "value": 500
+    },
+    {
+      "id": "clockwork_gallery_relic_5",
+      "x": 22,
+      "y": 16,
+      "value": 250
+    }
+  ],
+  "sentinels": [
+    {
+      "id": "clockwork_gallery_sentinel_0",
+      "patrol": [
+        {
+          "x": 10,
+          "y": 2
+        },
+        {
+          "x": 15,
+          "y": 2
+        },
+        {
+          "x": 15,
+          "y": 4
+        },
+        {
+          "x": 10,
+          "y": 4
+        }
+      ]
+    },
+    {
+      "id": "clockwork_gallery_sentinel_1",
+      "patrol": [
+        {
+          "x": 20,
+          "y": 2
+        },
+        {
+          "x": 23,
+          "y": 2
+        },
+        {
+          "x": 23,
+          "y": 4
+        },
+        {
+          "x": 20,
+          "y": 4
+        }
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "x": 1,
+      "y": 1,
+      "width": 7,
+      "height": 6,
+      "name": "THE ESCAPEMENT",
+      "style": "wood"
+    },
+    {
+      "x": 9,
+      "y": 1,
+      "width": 8,
+      "height": 6,
+      "name": "BRASS HALL",
+      "style": "marble"
+    },
+    {
+      "x": 18,
+      "y": 1,
+      "width": 7,
+      "height": 6,
+      "name": "CHRONOMETERS",
+      "style": "wood"
+    },
+    {
+      "x": 1,
+      "y": 8,
+      "width": 7,
+      "height": 5,
+      "name": "GEARWORKS",
+      "style": "wood"
+    },
+    {
+      "x": 9,
+      "y": 8,
+      "width": 8,
+      "height": 5,
+      "name": "THE REGULATOR",
+      "style": "marble"
+    },
+    {
+      "x": 18,
+      "y": 8,
+      "width": 7,
+      "height": 5,
+      "name": "WATCHMAKERS",
+      "style": "wood"
+    },
+    {
+      "x": 1,
+      "y": 14,
+      "width": 24,
+      "height": 5,
+      "name": "PENDULUM WALK",
+      "style": "marble"
+    }
+  ],
+  "fixtures": [
+    {
+      "kind": "display",
+      "x": 3,
+      "y": 3
+    },
+    {
+      "kind": "display",
+      "x": 6,
+      "y": 3
+    },
+    {
+      "kind": "shelf",
+      "x": 10,
+      "y": 3
+    },
+    {
+      "kind": "shelf",
+      "x": 15,
+      "y": 3
+    },
+    {
+      "kind": "display",
+      "x": 20,
+      "y": 3
+    },
+    {
+      "kind": "display",
+      "x": 23,
+      "y": 3
+    },
+    {
+      "kind": "bench",
+      "x": 3,
+      "y": 9
+    },
+    {
+      "kind": "plant",
+      "x": 6,
+      "y": 11
+    },
+    {
+      "kind": "bench",
+      "x": 10,
+      "y": 9
+    },
+    {
+      "kind": "shelf",
+      "x": 15,
+      "y": 11
+    },
+    {
+      "kind": "plant",
+      "x": 20,
+      "y": 9
+    },
+    {
+      "kind": "display",
+      "x": 23,
+      "y": 11
+    },
+    {
+      "kind": "bench",
+      "x": 6,
+      "y": 16
+    },
+    {
+      "kind": "plant",
+      "x": 14,
+      "y": 16
+    }
+  ],
+  "mechanics": {
+    "tasks": [
+      {
+        "id": "clockwork_gallery_task_0",
+        "title": "Align the sigils",
+        "kind": "sequence",
+        "cell": {
+          "x": 4,
+          "y": 2
+        },
+        "solution": [
+          2,
+          0,
+          3
+        ]
+      },
+      {
+        "id": "clockwork_gallery_task_1",
+        "title": "Power the regulator",
+        "kind": "switches",
+        "cell": {
+          "x": 12,
+          "y": 10
+        },
+        "solution": [
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "id": "clockwork_gallery_task_2",
+        "title": "Tune the pendulum",
+        "kind": "dial",
+        "cell": {
+          "x": 21,
+          "y": 16
+        },
+        "solution": [
+          3
+        ]
+      }
+    ],
+    "tasksRequired": true,
+    "passages": [
+      {
+        "id": "clockwork_gallery_passage",
+        "name": "Gear tunnel",
+        "a": {
+          "x": 3,
+          "y": 11
+        },
+        "b": {
+          "x": 20,
+          "y": 15
+        }
+      }
+    ],
+    "sabotages": [
+      {
+        "kind": "blackout",
+        "atSecond": 6,
+        "duration": 18,
+        "console": {
+          "x": 6,
+          "y": 2
+        }
+      },
+      {
+        "kind": "exitSeal",
+        "atSecond": 40,
+        "duration": 20,
+        "console": {
+          "x": 6,
+          "y": 2
+        }
+      }
+    ]
+  }
+}

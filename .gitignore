@@ -1,0 +1,14 @@
+.DS_Store
+.build/
+.derivedData*/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+artifacts/
+Server/node_modules/
+.codex/
+.agents/
+.aws/
+.env
+.env.*
+!.env.example
